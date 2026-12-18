@@ -1,6 +1,8 @@
 
-[我的广告拦截规则](https://raw.githubusercontent.com/Nullbytename/Nullbytename/main/Nullbytename.txt)
+[链接](https://raw.githubusercontent.com/Nullbytename/Nullbytename/main/Nullbytename.txt)
 
+[加速链接]
+(https://gcore.jsdelivr.net/gh/Nullbytename/Nullbytename@main/Nullbytename.txt)
 
 我推荐些规则：
 
